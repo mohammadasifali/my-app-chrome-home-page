@@ -1,0 +1,39 @@
+.animated-features {
+  position: relative;
+  height: 400vh; // long scroll area
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  .scene-headline {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 2rem 0 1rem;
+    text-align: center;
+    opacity: 0; // animated in by GSAP
+  }
+
+  .mockup,
+  .extensions-logos,
+  .tabs-ui,
+  .built-in-ui {
+    margin: 1rem auto;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 500;
+    opacity: 0; // initial state
+  }
+
+  .extensions-logos div,
+  .tabs-ui div,
+  .built-in-ui div {
+    margin: 0.5rem 0;
+    padding: 0.75rem 1rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: inline-block;
+  }
+}
